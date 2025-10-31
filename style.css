@@ -1,0 +1,459 @@
+body{
+    background-color: wheat;
+}
+#card1{
+    width: 0;
+    height: 0;
+    position: absolute;
+    top: 15rem;
+    left: 7rem;
+    border-top: 5rem solid red; 
+    
+    border-left: 4rem solid white;
+    border-right: 4rem solid  white;
+    z-index: 6;
+    
+}
+#card2{
+    position: absolute;
+    background-color: red;
+    top: 11.8rem;
+    left: 6.8rem;
+    width: 4.5rem;
+    height: 4.5rem;
+    border-radius: 50%;  
+    z-index: 7;
+    
+}
+
+#card3{
+    position: absolute;
+    background-color: red;
+    top: 11.8rem;
+    left: 10.66rem;
+    width: 4.5rem;
+    height: 4.5rem;
+    border-radius: 50%;  
+    z-index: 7;
+     
+}
+
+#card4{
+    width: 0;
+    height: 0;
+    position: absolute;
+    top: 8rem;
+    left: 4rem;
+    border-top: 1.8rem solid red; 
+    
+    border-left: 1.4rem solid white;
+    border-right: 1.4rem solid  white;
+    
+    z-index: 4;
+}
+#card5{
+    position: absolute;
+    background-color: red;
+    top: 6.9rem;
+    left: 3.966rem;
+    width: 1.6rem;
+    height: 1.6rem;
+    border-radius: 50%;  
+    z-index: 7;
+    
+}
+
+#card6{
+    position: absolute;
+    background-color: red;
+    top: 6.9rem;
+    left: 5.182rem;
+    width: 1.6rem;
+    height: 1.6rem;
+    border-radius: 50%;  
+    z-index: 7;
+     
+}
+#card7{
+     width: 16rem;
+    height: 25rem;
+    position: absolute;
+    top: 3rem ;
+    left: 3rem;
+    /* border-top: 5rem solid black;  */
+    background-color: white;
+    border-radius: 0.5rem;
+    box-sizing: border-box;
+    border: 0.1rem solid white;
+    
+    z-index: 1;
+   
+    /* border-left: 4rem solid white;
+    border-right: 4rem solid  white;
+     */
+}
+
+#A{
+    color: red;
+    transform: rotate(180deg);
+    position: absolute;
+    top: 21.5rem;
+    right: 1.5rem;
+    font-size: 3rem
+}
+#B{
+    color: red;
+    position: absolute;
+    top: 0.3rem;
+    right: 12.6rem;
+    font-size: 3rem
+}
+
+
+#card8{
+    width: 0;
+    height: 0;
+    position: absolute;
+    top: 21.5rem;
+    left: 15rem;
+    border-bottom: 1.8rem solid red; 
+    
+    border-left: 1.3rem solid white;
+    border-right: 1.3rem solid  white;
+    
+    z-index: 4;
+}
+#card9{
+    position: absolute;
+    background-color: red;
+    top: 22.78rem;
+    left: 14.96rem;
+    width: 1.6rem;
+    height: 1.6rem;
+    border-radius: 50%;  
+    z-index: 7;
+    
+}
+
+#card11{
+    position: absolute;
+    background-color: red;
+    top: 22.78rem;
+    left: 15.94rem;
+    width: 1.6rem;
+    height: 1.6rem;
+    border-radius: 50%;  
+    z-index: 7;
+     
+}
+
+/* new card */
+
+#box2{
+     width: 16rem;
+    height: 25rem;
+    position: absolute;
+    top: 3rem ;
+    left: 21rem;
+    /* border-top: 5rem solid black;  */
+    background-color: white;
+    border-radius: 0.5rem;
+    box-sizing: border-box;
+    border: 0.1rem solid white;
+    
+    z-index: 1;
+}
+
+
+
+#card12{
+    width: 0;
+    height: 0;
+    position: absolute;
+    top: 15rem;
+    left: 25rem;
+    border-top: 5rem solid red; 
+    
+    border-left: 4rem solid white;
+    border-right: 4rem solid  white;
+    z-index: 7;
+    
+    
+}
+#card13{
+     width: 0;
+    height: 0;
+    position: absolute;
+    top: 10rem;
+    left: 25rem;
+    border-bottom: 5rem solid red; 
+    
+    border-left: 4rem solid white;
+    border-right: 4rem solid  white;
+     
+    z-index: 7;
+}
+
+
+#card14{
+    width: 0;
+    height: 0;
+    position: absolute;
+    top: 9rem;
+    left: 22.5rem;
+    border-top: 1.8rem solid red; 
+    
+    border-left: 1.4rem solid white;
+    border-right: 1.4rem solid  white;
+    z-index: 8;
+    
+    
+}
+#card15{
+     width: 0;
+    height: 0;
+    position: absolute;
+    top: 7.22rem;
+    left: 22.5rem;
+    border-bottom: 1.8rem solid red; 
+    
+    border-left: 1.4rem solid white;
+    border-right: 1.4rem solid  white;
+     
+    z-index: 8;
+}
+
+
+
+#card16 {
+    width: 0;
+    height: 0;
+    position: absolute;
+    top: 22.16rem;
+    left: 32.7rem;
+    border-top: 1.8rem solid red; 
+    
+    border-left: 1.4rem solid white;
+    border-right: 1.4rem solid  white;
+    z-index: 8;
+    
+    
+}
+#card17{
+     width: 0;
+    height: 0;
+    position: absolute;
+    top: 20.46rem;
+    left: 32.7rem;
+    border-bottom: 1.8rem solid red; 
+    
+    border-left: 1.4rem solid white;
+    border-right: 1.4rem solid  white;
+     
+    z-index: 8;
+}
+
+
+
+/* new card */
+
+#box3{
+    width: 16rem;
+    height: 25rem;
+    position: absolute;
+    top: 3rem ;
+    left: 39rem;
+    /* border-top: 5rem solid black;  */
+    background-color: white;
+    border-radius: 0.5rem;
+    box-sizing: border-box;
+    border: 0.1rem solid white;
+    
+    z-index: 1;
+}
+
+
+#c{
+    color: black;
+    transform: rotate(180deg);
+    position: absolute;
+    top: 21.5rem;
+    right: 1.5rem;
+    font-size: 3rem
+}
+#d{
+    color: black;
+    position: absolute;
+    top: 0.3rem;
+    right: 12.6rem;
+    font-size: 3rem
+}
+
+
+#card18{
+    width: 0;
+    height: 0;
+    position: absolute;
+    top: 10rem;
+    left: 43rem;
+    border-bottom: 5rem solid black; 
+    
+    border-left: 4rem solid white;
+    border-right: 4rem solid  white;
+    z-index: 7;
+}
+
+#card19{
+     position: absolute;
+    background-color: black;
+    top: 14rem;
+    left: 46.5rem;
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%; 
+    z-index: 15; 
+    
+}
+
+#card20{
+     position: absolute;
+    position: absolute;
+    background-color: black;
+    top: 14rem;
+    left: 42.5rem;
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+    z-index: 15;  
+     
+    
+}
+
+
+#card21{
+   background-color:black;
+    position: absolute;
+    top: 12.5rem;
+    left: 45rem;
+    height: 8rem;
+    width: 4rem;
+    z-index: 8;
+
+}
+    
+    
+ #card22{
+    position: absolute;
+    position: absolute;
+    background-color: white;
+    top: 15.5rem;
+    left: 41.9rem;
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;  
+    z-index: 8;
+} 
+ #card23{
+    position: absolute;
+    position: absolute;
+    background-color: white;
+    top: 15.5rem;
+    left: 47.1rem;
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+    z-index: 8;  
+    
+} 
+
+
+
+
+
+#box4{
+     width: 16rem;
+    height: 25rem;
+    position: absolute;
+    top: 3rem ;
+    left: 60rem;
+    /* border-top: 5rem solid black;  */
+    background-color: white;
+    border-radius: 0.5rem;
+    box-sizing: border-box;
+    border: 0.1rem solid white;
+    
+    z-index: 1;
+}
+
+
+#card27{
+    position: absolute;
+    position: absolute;
+    background-color: black;
+    top: 11rem;
+    left: 66rem;
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%; 
+    z-index: 8;
+    
+}
+#card28{
+    position: absolute;
+    position: absolute;
+    background-color: black;
+    top: 14rem;
+    left: 68rem;
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;  
+    z-index: 15; 
+}
+
+#card29{
+    position: absolute;
+    position: absolute;
+    background-color: black;
+    top: 14rem;
+    left: 64rem;
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;  
+    z-index: 15;
+}
+
+#card30{
+   background-color:black;
+    position: absolute;
+    top: 13rem;
+    left: 66.6rem;
+    height: 8rem;
+    width: 4rem;
+    z-index: 8;
+
+}
+    
+    
+ #card31{
+    position: absolute;
+    position: absolute;
+    background-color: white;
+    top: 16rem;
+    left: 68.5rem;
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;  
+    z-index: 8;
+} 
+ #card32{
+    position: absolute;
+    position: absolute;
+    background-color: white;
+    top: 16rem;
+    left: 63.4rem;
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+    z-index: 8;  
+    
+} 
